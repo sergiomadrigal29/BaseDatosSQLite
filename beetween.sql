@@ -1,0 +1,1 @@
+SELECT * FROM Carrera WHERE Duracion BETWEEN 5 AND 6

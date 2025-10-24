@@ -1,0 +1,1 @@
+SELECT * FROM Carrera WHERE idCarrera IN(0,1,4,2,3,8)

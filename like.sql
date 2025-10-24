@@ -1,0 +1,1 @@
+SELECT * FROM Carrera WHERE Nombre like 'Ing%'
